@@ -140,15 +140,3 @@ SBA-PPP-Loan-Analysis/
     └── README.md
 ```
 
-## Notes
-
-The repository should contain only datasets that you are legally permitted to redistribute. If the original dataset is not included, provide instructions for obtaining it instead.
-
----
-
-## Resume Description
-
-**SBA PPP Loan Data Analysis & Visualization**
-
-- **Analyzed PPP lending data using SQL** to identify trends across lenders, industries, states, demographics, and loan forgiveness.
-- Built **NAICS sector mappings and Tableau-ready SQL views** using joins, CTEs, aggregations, and window functions.
