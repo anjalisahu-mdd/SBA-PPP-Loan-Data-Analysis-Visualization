@@ -47,7 +47,36 @@ The Python and SQL workflows appear to use different source-data paths: the note
 - The notebook calculates a skewness of **1.938848** and kurtosis of **3.699537** for `CurrentApprovalAmount` after filtering. This supports a positively skewed loan-amount distribution in that notebook’s dataset; it does not establish broader population conclusions.
 - The notebook includes exploratory plots and crosstabs for processing method, borrower state, loan status, ethnicity, business type, race, approval amount, and forgiveness versus approval amount.
 - SQL scripts contain queries for the requested lending segments, but no SQL result tables are included. Therefore, lender rankings, state or industry leaders, year-over-year differences, and forgiveness totals cannot be reported as verified numeric findings from this repository.
-- No Tableau dashboard or visualization exports are included; the repository provides a SQL view definition intended to support visualization.
+- No Tableau dashboard is included. The figures below are saved outputs from the EDA notebook; they are descriptive and do not establish causation.
+
+
+## Figures
+
+These figures are exported from saved outputs in the EDA notebook. They reflect that notebook's source data and code; the source CSV is not included in this repository.
+
+### Approval amount distribution
+
+![Approval amount distribution](figures/approval-amount-distribution.png)
+
+The notebook plots `CurrentApprovalAmount` in thousands.
+
+### Forgiveness amount versus approval amount
+
+![Forgiveness amount versus approval amount](figures/forgiveness-vs-approval-amount.png)
+
+Descriptive comparison of `ForgivenessAmount` and `CurrentApprovalAmount`; this does not imply causation.
+
+### Loan status by borrower ethnicity
+
+![Loan status by borrower ethnicity](figures/loan-status-by-ethnicity.png)
+
+Loan counts grouped by `Ethnicity` and colored by `LoanStatus` in the notebook.
+
+### Correlation heatmap
+
+![Correlation heatmap](figures/correlation-heatmap.png)
+
+The notebook's correlation matrix across numeric columns. Correlation does not establish causation.
 
 ## Running the project
 
